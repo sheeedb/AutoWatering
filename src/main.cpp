@@ -5,7 +5,7 @@
 #define NASOS_ON HIGH
 #define NASOS_OFF LOW
 
-// время последней проверки влажности
+// глобальные переменные
 unsigned long poslednyayaProverka = 0;
 unsigned long nachaloPoliva = 0;
 unsigned long maxTimePoliva = 10000;
